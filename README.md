@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**anastaalex/ANASTAALEX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Alex! 👋
 
-Here are some ideas to get you started:
+🎓 Informatics & Telecommunications graduate  
+💻 Software Development | AI Applications | Web & Mobile Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building practical applications that solve real-world problems. I'm particularly interested in artificial intelligence, interactive software, and exploring new technologies.
+
+### 🚀 Featured Projects
+
+- **The Tiebreaker** — An AI-assisted web app for making better-informed decisions. *(In development)*
+- **VR Exposure Therapy** — An immersive virtual reality project exploring exposure therapy.
+- **Personal Finance Tracker** — A Flutter application for managing personal finances.
+
+### 🛠️ Technologies
+
+Python · JavaScript · TypeScript · Flutter · Dart · Unity · C# · Git
+
+### 📚 Currently Exploring
+
+- AI-powered application development
+- Modern web development
+- Productivity and automation tools
+
+### 📫 Let's Connect
+
+Open to collaboration, learning opportunities, and software development projects.
